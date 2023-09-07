@@ -10,7 +10,7 @@ The goal of this iteration is to improve the work done from the previous iterati
 4. Redirect to the polls index page and show an error message if someone goes to a poll detail page when the poll is not available.
 5. Users get only one vote per poll.
 6. Configuration data are externalized for security enhancements.
-7. Tests are automated in GitHub.
+7. Unit tests are automated in GitHub.
 
 ## Milestone
 
@@ -20,7 +20,7 @@ The goal of this iteration is to improve the work done from the previous iterati
 4. The result page appearance are improved.
 5. The web site automatically redirect to the correct and available pages. 
 6. Configuration data are externalized.
-7. Unit tests are automated in GitHub
+7. Unit tests are automated in GitHub.
 
 ## Tasks
 
