@@ -48,6 +48,12 @@ At the start of each iteration, the project plans and project requirements are r
 | | The vote results can be shown without voting. |
 | | Configuration data are externalized. |
 | | Unit tests are automated in GitHub. |
+| 3 | Authentication system is implemented. |
+| | The link for login or logout is placed in the navigation bar. |
+| | A visitor is able to login and logout. |
+| | A visitor has to login to vote. |
+| | The users can view and edit their selected votes. |
+| | A visual confirmation is shown when a user submit a vote. |
 
 ## Technology and Tools
 
