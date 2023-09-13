@@ -20,7 +20,7 @@ The goal of this iteration is to add authentication system to the previous itera
 3. A visitor is able to login and logout.
 4. In order to vote, a visitor has to login.
 5. The users can view and edit their selected votes.
-6. A visual confirmation when a user submit a vote is shown.
+6. A visual confirmation is shown when a user submit a vote.
 
 ## Tasks
 
