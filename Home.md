@@ -4,6 +4,7 @@
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
+* [[Domain Model]]
 
 ### Iteration Plans
 * [[Iteration 1 Plan]] and [Iteration 1 Task Board](https://github.com/users/J-Jullaphong/projects/2/views/1)
