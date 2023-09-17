@@ -11,6 +11,6 @@
 
 ### Relationships
 
-- A `Vote` is voted by a `User`. A `Vote` has only one `User`, but A `User` can have multiple `Vote`.
+- A `Vote` is voted by a `User`. A `Vote` has only one `User`, but a `User` can have multiple `Vote`.
 - A `Choice` is selected by a `Vote`. A `Vote` has only one `Choice` that is selected by a `User`. 
 - A `Question` contains multiple `Choice`.
