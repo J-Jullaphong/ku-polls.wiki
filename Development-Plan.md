@@ -54,6 +54,10 @@ At the start of each iteration, the project plans and project requirements are r
 | | A visitor has to login to vote. |
 | | The users can view and edit their selected votes. |
 | | A visual confirmation is shown when a user submit a vote. |
+| 4 | The web app displays all published polls. |
+| | Installation and How To Run guides are added. |
+| | Code are revised and cleaned up. |
+| | A release v1.0.0 is released on GitHub. |
 
 ## Technology and Tools
 
