@@ -58,6 +58,7 @@ At the start of each iteration, the project plans and project requirements are r
 | | Installation and How To Run guides are added. |
 | | Code are revised and cleaned up. |
 | | A release v1.0.0 is released on GitHub. |
+| | Data fixtures for provided users and polls are created. |
 
 ## Technology and Tools
 
