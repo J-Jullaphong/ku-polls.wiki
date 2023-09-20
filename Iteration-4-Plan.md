@@ -16,6 +16,7 @@ The goal of this iteration is to revise the web application made from the previo
 2. Installation and How To Run guides are added for others.
 3. Code are revised and cleaned up.
 4. A release v1.0.0 is released on GitHub.
+5. Data fixtures for provided users and polls are created.
 
 ## Tasks
 
