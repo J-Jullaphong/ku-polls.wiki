@@ -13,7 +13,7 @@ The goal of this iteration is to revise the web application made from the previo
 ## Milestone
 
 1. The web app displays all published polls.
-2. Installation and How To Run guides are added for other users.
+2. Installation and How To Run guides are added for others.
 3. Code are revised and cleaned up
 4. A release v1.0.0 is released on GitHub.
 
